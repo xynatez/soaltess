@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7f6;color:#183332;font:16px/1.55 system-ui,sans-serif}
+header,main{width:min(740px,92%);margin:auto}
+header,.top,.actions{display:flex;align-items:center;gap:12px}
+header{padding:22px 0;border-bottom:1px solid #d9e2df;font-size:20px;letter-spacing:-.6px}
+header span,#count{margin-left:auto;letter-spacing:0;font-size:14px;color:#526b68}
+h1{font: bold 38px Georgia,serif;letter-spacing:-1px;margin:26px 0 16px}
+#track{display:flex;gap:5px;margin-bottom:22px}
+i{height:6px;flex:1;background:#dbe5e2;border-radius:4px}
+i.active{background:#0b756b}
+section{background:white;border:1px solid #dce5e2;border-radius:20px;padding:clamp(18px,4vw,32px);box-shadow:0 5px 20px #154a4010}
+small{color:#09685d;text-transform:uppercase;font-weight:750;letter-spacing:1.5px;font-size:12px}
+p{margin:10px 0 16px}
+h2{font-size:19px;line-height:1.4;margin:12px 0 18px}
+button{font:inherit;cursor:pointer;border:0;border-radius:11px;color:inherit}
+.option{display:flex;align-items:center;text-align:left;gap:13px;padding:11px 14px;width:100%;background:white;border:1px solid #d4dfdc;margin:9px 0;font-size:15px}
+.option b{border-radius:8px;background:#eff4f3;min-width:31px;line-height:31px;text-align:center}
+.option:enabled:hover,.picked,.good{border-color:#087467;background:#edf9f6}
+.picked b,.good b,.primary{background:#076960;color:white}
+.bad{background:#fff3f1;border-color:#c45746}
+.bad b{color:white;background:#a9372d}
+.actions{justify-content:space-between;margin-top:20px;color:#526b68;font-size:14px}
+.primary{padding:13px 20px;font-weight:650;font-size:15px}
+.primary:enabled:hover{background:#004f47}
+button:disabled{cursor:default;opacity:1}
+.primary:disabled{background:#e2eae7;color:#526b68}
+aside,details{margin-top:18px;padding:16px;background:#f3f7f6;border-radius:12px;font-size:15px}
+a,.ok{color:#006358}
+.no{color:#a02b21}
+summary{cursor:pointer;font-weight:bold}
+footer{text-align:center;color:#5b726e;font-size:13px;padding:22px 0}
+output{font:bold 50px Georgia;display:block;color:#076960;margin:16px 0}
+@media(max-width:540px){header{padding:14px 0}h1{font-size:29px;margin:18px 0 12px}#track{margin-bottom:14px}.option{padding:10px;gap:10px}.primary{padding:12px}body{font-size:15px}h2{font-size:17px}}
